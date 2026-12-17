@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "revision": 2,
+  "generated_at": "2026-12-17T14:41:00Z",
+  "categories": [
+    {
+      "id": "tools",
+      "name": "效率工具"
+    },
+    {
+      "id": "media",
+      "name": "影音图像"
+    },
+    {
+      "id": "system",
+      "name": "系统定制"
+    }
+  ],
+  "projects": [
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "summary": "在同一局域网内跨设备传送文件和文本。",
+      "category": "tools",
+      "platforms": [
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "kind": "app",
+      "source": {
+        "repo": "localsend/localsend",
+        "repo_id": 578822531,
+        "license": "Apache-2.0",
+        "license_file": "LICENSE",
+        "tag": "v1.17.0",
+        "release_id": 201219093,
+        "published": "2025-02-20"
+      },
+      "assets": [
+        {
+          "platform": "Windows",
+          "arch": "x64",
+          "target": "桌面",
+          "file": "LocalSend-1.17.0-windows-x86-64.exe",
+          "bytes": 14895464
+        },
+        {
+          "platform": "Windows",
+          "arch": "x64",
+          "target": "桌面",
+          "file": "LocalSend-1.17.0-windows-x86-64.zip",
+          "bytes": 18766124
+        },
+        {
+          "platform": "Android",
+          "arch": "arm64",
+          "target": null,
+          "file": "LocalSend-1.17.0-android-arm64v8.apk",
+          "bytes": 17491108
+        },
+        {
+          "platform": "Android",
+          "arch": "armv7",
+          "target": null,
+          "file": "LocalSend-1.17.0-android-arm32v7.apk",
+          "bytes": 17127455
+        },
+        {
+          "platform": "Android",
+          "arch": "x64",
+          "target": null,
+          "file": "LocalSend-1.17.0-android-x64.apk",
+          "bytes": 17729207
+        },
+        {
+          "platform": "macOS",
+          "arch": null,
+          "target": "桌面",
+          "file": "LocalSend-1.17.0.dmg",
+          "bytes": 32493186
+        }
+      ]
+    },
+    {
+      "id": "misatv",
+      "name": "MisaTV",
+      "summary": "在桌面和移动设备上播放自选视频源。",
+      "category": "media",
+      "platforms": [
+        "Windows",
+        "Android",
+        "macOS"
+      ],
+      "kind": "app",
+      "source": {
+        "repo": "yagami-hue/MisaTV",
+        "repo_id": 1424147781,
+        "license": "GPL-3.0",
+        "license_file": "LICENSE",
+        "tag": "v1.6.0",
+        "release_id": 476862368,
+        "published": "2026-12-10"
+      },
+      "assets": [
+        {
+          "platform": "Windows",
+          "arch": "x64",
+          "target": "桌面",
+          "file": "MisaTV-1.6.0-windows-x64.zip",
+          "bytes": 213512107
+        },
+        {
+          "platform": "macOS",
+          "arch": "arm64",
+          "target": "桌面",
+          "file": "MisaTV-1.6.0-macos-arm64.zip",
+          "bytes": 63969322
+        },
+        {
+          "platform": "Android",
+          "arch": "arm64",
+          "target": "全功能版",
+          "file": "MisaTV-1.6.0-android-arm64.apk",
+          "bytes": 86509220
+        }
+      ]
+    },
+    {
+      "id": "powertoys",
+      "name": "PowerToys",
+      "summary": "管理窗口布局、快捷键与批量文件重命名。",
+      "category": "tools",
+      "platforms": [
+        "Windows"
+      ],
+      "kind": "app",
+      "source": {
+        "repo": "microsoft/PowerToys",
+        "repo_id": 184456251,
+        "license": "MIT",
+        "license_file": "LICENSE",
+        "tag": "v0.102.3290",
+        "release_id": 462193052,
+        "published": "2026-12-01"
+      },
+      "assets": [
+        {
+          "platform": "Windows",
+          "arch": "x64",
+          "target": "桌面",
+          "file": "PowerToysSetup-0.102.3290.0-x64.exe",
+          "bytes": 304273568
+        },
+        {
+          "platform": "Windows",
+          "arch": "arm64",
+          "target": "桌面",
+          "file": "PowerToysSetup-0.102.3290.0-arm64.exe",
+          "bytes": 294276920
+        }
+      ]
+    },
+    {
+      "id": "sharex",
+      "name": "ShareX",
+      "summary": "截取屏幕、录制画面并标注图片。",
+      "category": "media",
+      "platforms": [
+        "Windows"
+      ],
+      "kind": "app",
+      "source": {
+        "repo": "ShareX/ShareX",
+        "repo_id": 13428264,
+        "license": "GPL-3.0",
+        "license_file": "LICENSE.txt",
+        "tag": "v22.5.0",
+        "release_id": 459772735,
+        "published": "2026-11-26"
+      },
+      "assets": [
+        {
+          "platform": "Windows",
+          "arch": "x64",
+          "target": "桌面",
+          "file": "ShareX-22.5.0-portable-x64.zip",
+          "bytes": 232582994
+        },
+        {
+          "platform": "Windows",
+          "arch": "x64",
+          "target": "桌面",
+          "file": "ShareX-22.5.0-setup-x64.exe",
+          "bytes": 168213936
+        }
+      ]
+    },
+    {
+      "id": "shizuku",
+      "name": "Shizuku",
+      "summary": "让授权应用通过系统服务调用 Android API。",
+      "category": "system",
+      "platforms": [
+        "Android"
+      ],
+      "kind": "app",
+      "source": {
+        "repo": "RikkaApps/Shizuku",
+        "repo_id": 92297825,
+        "license": "Apache-2.0",
+        "license_file": "LICENSE",
+        "tag": "v13.6.0",
+        "release_id": 220853980,
+        "published": "2025-05-25"
+      },
+      "assets": [
+        {
+          "platform": "Android",
+          "arch": null,
+          "target": null,
+          "file": "shizuku-v13.6.0.r1086.2650830c-release.apk",
+          "bytes": 2571773
+        }
+      ]
+    },
+    {
+      "id": "subtitle",
+      "name": "字幕助手",
+      "summary": "为示例播放器添加双语字幕面板。",
+      "category": "media",
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "kind": "extension",
+      "dependency": {
+        "host": "示例播放器",
+        "versions": "≥ 3.0 且 < 4.0",
+        "scope": "播放器窗口"
+      },
+      "source": null,
+      "assets": []
+    },
+    {
+      "id": "clock",
+      "name": "状态栏时钟",
+      "summary": "通过 LSPosed 调整系统时钟的显示格式。",
+      "category": "system",
+      "platforms": [
+        "Android"
+      ],
+      "kind": "module",
+      "dependency": {
+        "host": "LSPosed",
+        "versions": null,
+        "scope": "系统界面（com.android.systemui）"
+      },
+      "source": null,
+      "assets": []
+    }
+  ]
+}

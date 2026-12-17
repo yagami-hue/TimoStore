@@ -1,0 +1,25 @@
+[package]
+name = "timo-store"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+
+[lib]
+name = "timo_lib"
+crate-type = ["cdylib", "staticlib", "rlib"]
+
+[build-dependencies]
+png = "0.18"
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-opener = "2"
+sha2 = "0.11"
+serde_json = "1"
+time = { version = "0.3", features = ["parsing"] }
+
+[profile.dev]
+debug = 0
+[profile.release]
+opt-level = 1

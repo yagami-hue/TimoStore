@@ -1,0 +1,11 @@
+.tools/
+node_modules/
+dist/
+target/
+src-tauri/gen/
+.env*
+*.log
+test-results/
+playwright-report/
+src-tauri/icons/icon.ico
+src-tauri/icons/icon.png
